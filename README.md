@@ -19,4 +19,6 @@ Please find the links to the repositories below:
 - YATE (Plugin): https://github.com/michaelkonstantinou/yate-jk-plugin
 - Python implementation: Work in progress
 
+# Video tutorial (How-to install and use)
 
+https://youtu.be/QqHhINVF7bs
